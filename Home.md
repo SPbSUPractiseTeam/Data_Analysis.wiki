@@ -1,1 +1,2 @@
 ## [Описание модулей анализа](https://docs.google.com/document/d/1Sx9AgpWq1u88boltRs073ZWRQ2lGlq5IG-Jk-mHRkHA/edit)
+## [Описание обработки входных данных](https://docs.google.com/document/d/12AQyASm_m0lV-aJQNmTCzIbfO2hj49unslcWMaxXjWY/edit)
